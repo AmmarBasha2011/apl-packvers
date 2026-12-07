@@ -1,0 +1,20 @@
+{
+  "name": "packvers",
+  "package": "packvers",
+  "version": "1.0.0",
+  "title": "مكتبة packvers — مكتبة packvers للغة APL للغة APL",
+  "description": "مكتبة packvers للغة APL. كلمات عربية للغة APL تلف حزمة packvers.",
+  "entry": "packvers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "packvers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "packvers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-packvers"
+}
