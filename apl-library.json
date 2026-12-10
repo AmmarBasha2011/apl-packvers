@@ -3,7 +3,7 @@
  "package": "packvers",
  "version": "1.0.0",
  "title": "مكتبة packvers للغة APL",
- "description": "مكتبة packvers للغة APL. كلمات عربية للغة APL تلف حزمة packvers.",
+ "description": "أدوات التعامل مع إصدارات الحزم ومتطلباتها بأسماء عربية: المحدّدات والوسوم.",
  "entry": "packvers_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
